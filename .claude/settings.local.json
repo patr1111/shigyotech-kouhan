@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -iE \"\\\\.\\(jpg|jpeg|png\\)$\")",
+      "Bash(ls -lt /c/Users/ppppa/Desktop/rapture/*.jpg /c/Users/ppppa/Desktop/rapture/*.jpeg /c/Users/ppppa/Desktop/rapture/*.png)",
+      "Bash(python3 -c \"from PIL import Image; print\\('PIL OK'\\)\")",
+      "Bash(python -c \"from PIL import Image; print\\('PIL OK'\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python \"C:\\\\Users\\\\ppppa\\\\Desktop\\\\combine_seminar.py\")"
+    ]
+  }
+}

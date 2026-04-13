@@ -1,0 +1,17 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary / Tool specific files
+# poppler等のバイナリや一時ファイルを想定
+*.log
+*.tmp
+poppler/
+bin/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# AI Tool specific (もし公開したくない場合)
+# sync.md
