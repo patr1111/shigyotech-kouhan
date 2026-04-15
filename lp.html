@@ -4,9 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>無料体験レッスン｜オールウェイズゴルフ24【本川越駅2分】</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
+  /* ===== WordPress theme overrides ===== */
+  .head_main { display: none !important; }
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
@@ -16,23 +17,27 @@
     --gold:        #c9a227;
     --orange:      #f77f00;
     --bg-light:    #f4f7f4;
-    --text-dark:   #1a1a1a;
-    --text-mid:    #555;
+    --text-dark:   #393621;
+    --text-mid:    #666;
     --white:       #ffffff;
   }
 
   body {
-    font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif;
+    font-family: "游ゴシック", "游ゴシック体", "ヒラギノ角ゴ Pro W3", "メイリオ", sans-serif;
     color: var(--text-dark);
-    line-height: 1.7;
+    line-height: 1.8;
     background: var(--white);
+  }
+
+  h1, h2, h3 {
+    font-family: "Noto Serif JP", "游明朝", YuMincho, serif;
   }
 
   /* ===== HERO ===== */
   .hero {
     background: linear-gradient(160deg, #0f2418 0%, #1b3a2a 60%, #2d5a3d 100%);
     color: var(--white);
-    padding: 40px 20px 48px;
+    padding: calc(16vw + 36px) 20px 48px; /* mobile: 16vw=header height */
     text-align: center;
     position: relative;
     overflow: hidden;
@@ -60,14 +65,22 @@
     position: relative;
   }
   .hero h1 {
-    font-size: clamp(26px, 7vw, 38px);
-    font-weight: 900;
-    line-height: 1.35;
+    font-size: clamp(24px, 6.5vw, 44px);
+    font-weight: 700;
+    line-height: 1.3;
     position: relative;
     margin-bottom: 10px;
-    letter-spacing: -0.02em;
+    letter-spacing: 0.02em;
   }
   .hero h1 span { color: var(--gold); }
+  .hero h1 .hero-lesson {
+    display: block;
+    font-size: clamp(16px, 4vw, 28px);
+    color: rgba(255,255,255,0.9);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-top: 4px;
+  }
   .hero-sub {
     font-size: 15px;
     opacity: 0.9;
@@ -451,13 +464,69 @@
   /* ===== SPACER for sticky CTA ===== */
   .sticky-spacer { height: 60px; }
 
-  /* ===== Desktop adjustments ===== */
+  /* ===== Section numbers/labels: Poppins ===== */
+  .section-label, .stat-num, .reason-num { font-family: "Poppins", sans-serif; }
+
+  /* ===== Tablet (640px+) ===== */
   @media (min-width: 640px) {
-    .hero { padding: 60px 40px 72px; }
-    .voice-grid { grid-template-columns: 1fr 1fr; }
-    .reason-grid { grid-template-columns: 1fr; }
     .sticky-cta { display: none; }
     .sticky-spacer { display: none; }
+    .voice-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ===== Desktop (900px+) ===== */
+  @media (min-width: 900px) {
+    .hero {
+      padding: calc(110px + 48px) 60px 72px; /* 110px=fixed header */
+    }
+    .hero h1 { font-size: clamp(36px, 3.5vw, 52px); }
+    .hero h1 .hero-lesson { font-size: clamp(20px, 2vw, 32px); }
+    .hero-badge { font-size: 14px; }
+    .hero-sub { font-size: 17px; }
+    .hero-trust span { font-size: 15px; padding: 8px 18px; }
+    .btn-primary { font-size: 20px; max-width: 480px; padding: 20px 32px; }
+
+    section { padding: 80px 60px; }
+    .voices { padding: 80px 60px; }
+    .voice-grid {
+      grid-template-columns: repeat(2, 1fr);
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .voices > div:first-child { max-width: 1100px; margin: 0 auto 24px; }
+
+    .features { padding: 80px 60px; }
+    .features > div { max-width: 1100px; margin: 0 auto; }
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1100px;
+    }
+    .feature-item { border-bottom: none; border: 1px solid #eee; border-radius: 10px; padding: 24px; }
+
+    .reasons { padding: 80px 60px; }
+    .reasons > div { max-width: 1100px; margin: 0 auto; }
+    .reason-grid {
+      grid-template-columns: repeat(3, 1fr);
+      max-width: 1100px;
+    }
+
+    .coach { padding: 80px 60px; }
+    .coach > div:first-child { max-width: 1100px; }
+    .coach-card { max-width: 800px; display: flex; flex-direction: row; }
+    .coach-header { width: 280px; flex-shrink: 0; flex-direction: column; align-items: center; padding: 40px 24px; }
+    .coach-body { padding: 40px; }
+
+    .faq { padding: 80px 60px; }
+    .faq-list { max-width: 900px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+    .faq-list > p, .faq-list > h2, .faq-list > .section-label { grid-column: 1 / -1; }
+
+    .stat-bar-inner { max-width: 900px; }
+
+    .cta-final { padding: 80px 60px; }
+    .btn-tel { max-width: 480px; }
+    .or-divider { max-width: 480px; }
   }
 </style>
 </head>
@@ -471,7 +540,7 @@
          alt="ALWAYS GOLF 24">
   </div>
   <div class="hero-badge">🏌️ 今なら体験レッスン無料！キャンペーン実施中</div>
-  <h1>そろそろゴルフ、<br><span>本川越</span>で始めませんか？</h1>
+  <h1>そろそろゴルフ、<span>本川越</span>で始めませんか？<span class="hero-lesson">【無料体験レッスン】</span></h1>
   <p class="hero-sub">まずは無料体験レッスンで「自分に合うか」確かめてください</p>
   <div class="hero-trust">
     <span>✅ 初心者歓迎</span>
