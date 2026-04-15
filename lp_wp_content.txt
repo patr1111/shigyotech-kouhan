@@ -1,0 +1,213 @@
+﻿<!-- wp:html -->
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-logo">
+    <img src="https://alwaysgolf24.jp/wp-content/uploads/2023/04/logo_white.svg"
+         onerror="this.outerHTML='<div style=\'font-size:20px;font-weight:900;color:#fff;letter-spacing:0.05em;\'>ALWAYS GOLF 24</div>'"
+         alt="ALWAYS GOLF 24">
+  </div>
+  <div class="hero-badge">🏌️ 今なら体験レッスン無料！キャンペーン実施中</div>
+  <h1>そろそろゴルフ、<br><span>本川越</span>で始めませんか？</h1>
+  <p class="hero-sub">まずは無料体験レッスンで「自分に合うか」確かめてください</p>
+  <div class="hero-trust">
+    <span>✅ 初心者歓迎</span>
+    <span>✅ 手ぶらでOK</span>
+    <span>✅ 本川越駅 徒歩2分</span>
+  </div>
+  <a href="https://alwaysgolf24.jp/trial_lesson_application/" class="btn-primary">
+    今すぐ無料体験を予約する
+    <small>登録不要・24時間ネット予約OK</small>
+  </a>
+</section>
+
+<!-- ===== STAT BAR ===== -->
+<div class="stat-bar">
+  <div class="stat-bar-inner">
+    <div class="stat-item">
+      <div class="stat-num">7<sup>割</sup></div>
+      <div class="stat-label">会員が未経験からスタート</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-num">50<sup>分</sup></div>
+      <div class="stat-label">で上達を実感できる体験レッスン</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-num">24<sup>h</sup></div>
+      <div class="stat-label">年中無休で通い放題</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== VOICES ===== -->
+<section class="voices">
+  <div style="max-width:640px;margin:0 auto;">
+    <p class="section-label">Customer Voice</p>
+    <h2 class="section-title">お客様の声</h2>
+    <p class="section-desc">同じ「そろそろ」という気持ちで来られた方の声です。</p>
+  </div>
+  <div class="voice-grid">
+    <div class="voice-card">
+      <p class="voice-text">丁寧な指導で楽しく続けられています。<br>初心者でも全然大丈夫でした！</p>
+      <p class="voice-attr">30代 女性・未経験スタート</p>
+    </div>
+    <div class="voice-card">
+      <p class="voice-text">駅近で通いやすく、ゴルフがもっと身近になりました。</p>
+      <p class="voice-attr">40代 男性・初心者</p>
+    </div>
+    <div class="voice-card">
+      <p class="voice-text">自信が持てて、ゴルフが楽しくなりました！友人にも勧めています。</p>
+      <p class="voice-attr">50代 男性・経験者</p>
+    </div>
+    <div class="voice-card">
+      <p class="voice-text">レンタルがあるので手ぶらで来られて気軽に通えます！</p>
+      <p class="voice-attr">30代 男性・未経験スタート</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features">
+  <div style="max-width:600px;margin:0 auto;">
+    <p class="section-label">Trial Lesson</p>
+    <h2 class="section-title"><span>無料体験50分</span>でできること</h2>
+    <p class="section-desc">通常レッスンと同じ内容を、まるごと無料で体験できます。</p>
+    <div class="feature-list">
+      <div class="feature-item">
+        <div class="feature-icon">🏌️</div>
+        <div class="feature-body">
+          <h3>正しいグリップ・スイングを習得</h3>
+          <p>専用器具「グリップ先生」を使い、初回から正しいフォームをマスター。未経験でも確実に基礎が身につきます。</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📹</div>
+        <div class="feature-body">
+          <h3>自分のスイングをカメラで確認</h3>
+          <p>2台の高速カメラが全スイングを記録。スロー再生でコーチと一緒に課題を確認し、その場で改善できます。</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🎮</div>
+        <div class="feature-body">
+          <h3>シミュレーターで楽しく打つ</h3>
+          <p>打った弾道・飛距離がスクリーンに映し出され、まるでゴルフ場にいる感覚。BGMが流れリラックスして練習できます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REASONS ===== -->
+<section class="reasons">
+  <div style="max-width:600px;margin:0 auto;">
+    <p class="section-label" style="color:var(--gold);">Why Choose Us</p>
+    <h2 class="section-title">選ばれる3つの理由</h2>
+    <p class="section-desc">川越・本川越で多くの方に選ばれ続けている理由があります。</p>
+    <div class="reason-grid">
+      <div class="reason-card">
+        <div class="reason-num">01</div>
+        <div class="reason-body">
+          <h3>PGA A級プロが全レッスンを担当</h3>
+          <p>日本プロゴルフ協会の最上位資格「ティーチングプロA級」保有。川越市出身の内田佳吾インストラクターが、あなただけのスイングを一緒に作ります。</p>
+        </div>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">02</div>
+        <div class="reason-body">
+          <h3>日本製高精度シミュレーター全7打席</h3>
+          <p>毎秒1,500コマの高速カメラで飛距離・スピン・ヘッドスピードをリアルタイム計測。上達が「見える」から続けられます。</p>
+        </div>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">03</div>
+        <div class="reason-body">
+          <h3>24時間営業・忙しくても通える</h3>
+          <p>深夜でも早朝でもOK。仕事帰り・買い物ついでに立ち寄れる本川越駅2分のインドアスクールです。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COACH ===== -->
+<section class="coach">
+  <div style="max-width:600px;margin:0 auto;">
+    <p class="section-label">Coach</p>
+    <h2 class="section-title">担当コーチ紹介</h2>
+    <p class="section-desc">全レッスンをひとりの専属プロが担当するため、指導にムラがありません。</p>
+  </div>
+  <div class="coach-card">
+    <div class="coach-header">
+      <div class="coach-avatar">🏌️</div>
+      <div>
+        <div class="coach-name">内田 佳吾</div>
+        <div class="coach-title">Keigo Uchida</div>
+        <div class="coach-badge">PGA ティーチングプロ A級</div>
+      </div>
+    </div>
+    <div class="coach-body">
+      <p>川越市出身。競技経験に裏付けられた実用的でわかりやすいレッスンが強みです。「型を押し付けず、あなただけのスイングを一緒に作りましょう」をモットーに、初心者から上級者まで丁寧に指導しています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq">
+  <div class="faq-list">
+    <p class="section-label">FAQ</p>
+    <h2 class="section-title">よくある不安・ご質問</h2>
+    <p class="section-desc" style="margin-bottom:20px;">「来てみてよかった」と思えるよう、不安を事前に解消します。</p>
+
+    <div class="faq-item">
+      <div class="faq-q">道具を持っていないのですが大丈夫ですか？</div>
+      <div class="faq-a">クラブ・シューズは無料レンタルあり。グローブのみお持ちください。完全手ぶらでお越しいただけます。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">体験後、その場で入会しないといけませんか？</div>
+      <div class="faq-a">まったく問題ありません。体験だけでお帰りいただいてもOKです。ご自身のペースでご検討ください。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">予約は難しいですか？登録が必要ですか？</div>
+      <div class="faq-a">登録不要です。希望の日付と時間を選ぶだけ。24時間いつでもネット予約できます。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">運動が苦手・体力がなくても大丈夫ですか？</div>
+      <div class="faq-a">インドア施設のため天候・気温を問わず快適に練習できます。年齢・体力に関わらず幅広い方が通われています。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="cta-final">
+  <h2>まずは<span>無料体験</span>から<br>始めてみましょう</h2>
+  <p>登録不要・手ぶらでOK・本川越駅 徒歩2分</p>
+
+  <a href="https://alwaysgolf24.jp/trial_lesson_application/" class="btn-primary" style="margin-bottom:16px;">
+    無料体験レッスンを予約する
+    <small>24時間ネット予約OK</small>
+  </a>
+
+  <div class="or-divider">または お電話でのご予約</div>
+
+  <a href="tel:0492986734" class="btn-tel">
+    📞 049-298-6734
+  </a>
+  <p style="font-size:12px;opacity:0.65;margin-top:8px;">
+    平日（火・水・金） 13:00〜22:00 ／ 土日祝 9:00〜18:00
+  </p>
+
+  <div class="access-box">
+    <strong>📍 本川越駅 徒歩2分</strong><br>
+    埼玉県川越市中原町1丁目2-6 カシーラ彩食館3階<br>
+    東武東上線 川越市駅 徒歩6分 ／ JR川越駅 徒歩12分
+  </div>
+</section>
+
+<!-- ===== STICKY CTA (mobile only) ===== -->
+<div class="sticky-cta">
+  <a href="https://alwaysgolf24.jp/trial_lesson_application/">今すぐ無料体験を予約する（登録不要）</a>
+</div>
+<div class="sticky-spacer"></div>
+<!-- /wp:html -->
