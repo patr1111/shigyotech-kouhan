@@ -1,5 +1,5 @@
 ---
-Last Updated: 2026-04-15 19:55 (JST)
+Last Updated: 2026-04-15 20:10 (JST)
 Version: V1
 ---
 
@@ -13,7 +13,10 @@ Version: V1
 
 - [x] `analytics-mcp` インストール済み（v0.2.0）
 - [x] `~/.cursor/mcp.json` に設定追加済み
-- [ ] **Google Cloud 認証設定**（← あなたがやること）
+- [x] **Google Cloud 認証設定** 完了
+  - プロジェクトID: `thermal-beach-493411-d9`
+  - サービスアカウント: `ga4-reader@thermal-beach-493411-d9.iam.gserviceaccount.com`
+  - GA4プロパティID: `405951712`
 
 ---
 
