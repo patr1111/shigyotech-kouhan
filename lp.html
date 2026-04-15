@@ -313,14 +313,13 @@
     gap: 16px;
   }
   .coach-avatar {
-    width: 72px; height: 72px;
+    width: 88px; height: 88px;
     border-radius: 50%;
     object-fit: cover;
+    object-position: top center;
     border: 3px solid var(--gold);
     flex-shrink: 0;
-    background: var(--green-mid);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 28px;
+    display: block;
   }
   .coach-name { font-size: 18px; font-weight: 900; }
   .coach-title { font-size: 12px; opacity: 0.8; margin-top: 4px; }
@@ -476,57 +475,106 @@
 
   /* ===== Desktop (900px+) ===== */
   @media (min-width: 900px) {
-    .hero {
-      padding: calc(110px + 48px) 60px 72px; /* 110px=fixed header */
-    }
-    .hero h1 { font-size: clamp(36px, 3.5vw, 52px); }
-    .hero h1 .hero-lesson { font-size: clamp(20px, 2vw, 32px); }
-    .hero-badge { font-size: 14px; }
-    .hero-sub { font-size: 17px; }
-    .hero-trust span { font-size: 15px; padding: 8px 18px; }
-    .btn-primary { font-size: 20px; max-width: 480px; padding: 20px 32px; }
+    /* --- Hero --- */
+    .hero { padding: calc(110px + 56px) 80px 80px; }
+    .hero h1 { font-size: 48px; }
+    .hero h1 .hero-lesson { font-size: 28px; }
+    .hero-badge { font-size: 15px; padding: 6px 20px; }
+    .hero-sub { font-size: 18px; }
+    .hero-trust span { font-size: 15px; padding: 8px 20px; }
+    .btn-primary { font-size: 22px; max-width: 520px; padding: 22px 40px; }
 
-    section { padding: 80px 60px; }
-    .voices { padding: 80px 60px; }
+    /* --- Sections common --- */
+    section { padding: 80px 80px; }
+    .section-title { font-size: 32px; }
+    .section-desc { font-size: 16px; }
+
+    /* --- Stat bar --- */
+    .stat-bar { padding: 36px 80px; }
+    .stat-bar-inner { max-width: 1000px; gap: 40px; }
+    .stat-num { font-size: 56px; }
+    .stat-label { font-size: 14px; }
+
+    /* --- Voices --- */
+    .voices { padding: 80px 80px; }
+    .voices > div:first-child { max-width: 1000px; margin: 0 auto 32px; }
     .voice-grid {
       grid-template-columns: repeat(2, 1fr);
-      max-width: 1100px;
+      max-width: 1000px;
       margin: 0 auto;
+      gap: 20px;
     }
-    .voices > div:first-child { max-width: 1100px; margin: 0 auto 24px; }
+    .voice-text { font-size: 16px; line-height: 1.7; }
+    .voice-attr { font-size: 14px; }
 
-    .features { padding: 80px 60px; }
-    .features > div { max-width: 1100px; margin: 0 auto; }
-    .feature-list {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      max-width: 1100px;
-    }
-    .feature-item { border-bottom: none; border: 1px solid #eee; border-radius: 10px; padding: 24px; }
+    /* --- Features (2-col on desktop for readability) --- */
+    .features { padding: 80px 80px; }
+    .features > div { max-width: 1000px; margin: 0 auto; }
+    .feature-list { max-width: 1000px; }
+    .feature-item { padding: 24px 0; }
+    .feature-body h3 { font-size: 18px; margin-bottom: 8px; }
+    .feature-body p { font-size: 15px; line-height: 1.8; }
+    .feature-icon { width: 56px; height: 56px; font-size: 26px; }
 
-    .reasons { padding: 80px 60px; }
+    /* --- Reasons (3-col) --- */
+    .reasons { padding: 80px 80px; }
     .reasons > div { max-width: 1100px; margin: 0 auto; }
-    .reason-grid {
-      grid-template-columns: repeat(3, 1fr);
-      max-width: 1100px;
+    .reason-grid { grid-template-columns: repeat(3, 1fr); max-width: 1100px; gap: 20px; }
+    .reason-card { padding: 28px 24px; }
+    .reason-body h3 { font-size: 17px; margin-bottom: 8px; }
+    .reason-body p { font-size: 14px; line-height: 1.8; }
+    .reason-num { font-size: 36px; }
+
+    /* --- Coach (photo left, text right) --- */
+    .coach { padding: 80px 80px; }
+    .coach > div:first-child { max-width: 1000px; margin: 0 auto 32px; }
+    .coach-card {
+      max-width: 900px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
     }
+    .coach-header {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      gap: 16px;
+    }
+    .coach-avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 4px solid var(--gold);
+    }
+    .coach-name { font-size: 22px; text-align: center; }
+    .coach-title { font-size: 13px; text-align: center; }
+    .coach-badge { font-size: 12px; }
+    .coach-body { padding: 40px 48px; display: flex; flex-direction: column; justify-content: center; }
+    .coach-body p { font-size: 16px; line-height: 1.9; }
 
-    .coach { padding: 80px 60px; }
-    .coach > div:first-child { max-width: 1100px; }
-    .coach-card { max-width: 800px; display: flex; flex-direction: row; }
-    .coach-header { width: 280px; flex-shrink: 0; flex-direction: column; align-items: center; padding: 40px 24px; }
-    .coach-body { padding: 40px; }
+    /* --- FAQ (2-col) --- */
+    .faq { padding: 80px 80px; }
+    .faq-list {
+      max-width: 1000px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 48px;
+    }
+    .faq-list > p.section-desc,
+    .faq-list > h2.section-title,
+    .faq-list > p.section-label { grid-column: 1 / -1; }
+    .faq-q { font-size: 16px; }
+    .faq-a { font-size: 15px; }
 
-    .faq { padding: 80px 60px; }
-    .faq-list { max-width: 900px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
-    .faq-list > p, .faq-list > h2, .faq-list > .section-label { grid-column: 1 / -1; }
-
-    .stat-bar-inner { max-width: 900px; }
-
-    .cta-final { padding: 80px 60px; }
-    .btn-tel { max-width: 480px; }
-    .or-divider { max-width: 480px; }
+    /* --- CTA Final --- */
+    .cta-final { padding: 80px 80px; }
+    .cta-final h2 { font-size: 36px; }
+    .cta-final p { font-size: 17px; }
+    .btn-tel { max-width: 520px; font-size: 24px; }
+    .or-divider { max-width: 520px; }
+    .access-box { font-size: 15px; }
   }
 </style>
 </head>
@@ -539,7 +587,7 @@
          onerror="this.outerHTML='<div style=\'font-size:20px;font-weight:900;color:#fff;letter-spacing:0.05em;\'>ALWAYS GOLF 24</div>'"
          alt="ALWAYS GOLF 24">
   </div>
-  <div class="hero-badge">🏌️ 今なら体験レッスン無料！キャンペーン実施中</div>
+  <div class="hero-badge">今なら体験レッスン無料！キャンペーン実施中</div>
   <h1>そろそろゴルフ、<span>本川越</span>で始めませんか？<span class="hero-lesson">【無料体験レッスン】</span></h1>
   <p class="hero-sub">まずは無料体験レッスンで「自分に合うか」確かめてください</p>
   <div class="hero-trust">
@@ -673,7 +721,9 @@
   </div>
   <div class="coach-card">
     <div class="coach-header">
-      <div class="coach-avatar">🏌️</div>
+      <img src="https://alwaysgolf24.jp/wp-content/uploads/2026/04/instructor_uchida.jpg"
+           class="coach-avatar"
+           alt="内田佳吾インストラクター">
       <div>
         <div class="coach-name">内田 佳吾</div>
         <div class="coach-title">Keigo Uchida</div>
